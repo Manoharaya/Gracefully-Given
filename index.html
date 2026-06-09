@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gracefully Given — Faith-Inspired Gift Boxes for Women</title>
+  <meta name="description" content="Thoughtfully curated faith-inspired gift boxes reminding women they are seen, valued, loved, and covered by God's grace. Shop gift boxes for every season of life." />
+  <meta name="keywords" content="faith gift boxes, Christian gifts for women, scripture gift boxes, encouragement gifts, healing gift box" />
+  <meta property="og:title" content="Gracefully Given — Faith-Inspired Gift Boxes" />
+  <meta property="og:description" content="Grace for Every Season of Life. Thoughtfully curated gift boxes created to remind women they are loved, valued, and never alone." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════════════════
+       NAVBAR
+  ══════════════════════════════════════════════════ -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <a href="#" class="nav-logo" aria-label="Gracefully Given Home">
+        <span class="nav-logo-main">Gracefully Given</span>
+        <span class="nav-logo-sub">Faith · Hope · Love</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#products" id="nav-shop">Shop</a></li>
+        <li><a href="#seasons" id="nav-seasons">Gift By Season</a></li>
+        <li><a href="#story" id="nav-story">Our Story</a></li>
+        <li><a href="#community" id="nav-community">Community</a></li>
+        <li><a href="#newsletter" id="nav-connect" class="nav-cart">🛒 Shop Now</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation">
+    <a href="#products" class="mobile-link">Shop</a>
+    <a href="#seasons" class="mobile-link">Gift By Season</a>
+    <a href="#story" class="mobile-link">Our Story</a>
+    <a href="#community" class="mobile-link">Community</a>
+    <a href="#newsletter" class="mobile-link">Join Us</a>
+  </div>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 1: HERO
+  ══════════════════════════════════════════════════ -->
+  <section class="hero" id="home" aria-label="Hero section">
+
+    <!-- Background Decoration -->
+    <div class="hero-bg-decoration" aria-hidden="true"></div>
+
+    <!-- SVG Floral Illustration — Top Left -->
+    <svg class="hero-floral hero-floral-tl" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <circle cx="100" cy="100" r="80" stroke="#C9896B" stroke-width="1.5" stroke-dasharray="4 6"/>
+      <path d="M100 20 C110 60 140 90 180 100 C140 110 110 140 100 180 C90 140 60 110 20 100 C60 90 90 60 100 20Z" fill="#C9896B" opacity="0.15"/>
+      <circle cx="100" cy="100" r="12" fill="#C9896B" opacity="0.2"/>
+      <path d="M100 60 L103 90 L130 80 L110 100 L130 120 L103 110 L100 140 L97 110 L70 120 L90 100 L70 80 L97 90Z" fill="#C9896B" opacity="0.12"/>
+    </svg>
+
+    <!-- SVG Floral — Bottom Right -->
+    <svg class="hero-floral hero-floral-br" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <path d="M80 10 C90 45 120 70 150 80 C120 90 90 115 80 150 C70 115 40 90 10 80 C40 70 70 45 80 10Z" fill="#A8B5A0" opacity="0.18"/>
+      <circle cx="80" cy="80" r="60" stroke="#A8B5A0" stroke-width="1" stroke-dasharray="3 5"/>
+      <circle cx="80" cy="80" r="10" fill="#A8B5A0" opacity="0.2"/>
+    </svg>
+
+    <div class="container">
+      <!-- Left: Content -->
+      <div class="hero-content">
+        <div class="hero-faith-label">
+          <span class="cross-icon">✝</span>
+          Faith-Inspired Gift Boxes
+        </div>
+
+        <h1 class="hero-headline">
+          Grace for Every<br />
+          <em>Season of Life</em>
+        </h1>
+
+        <p class="hero-subheadline">
+          Thoughtfully curated gift boxes created to remind women they are seen, valued, loved, and covered by God's grace.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#products" class="btn btn-primary" id="hero-cta-shop">
+            Shop Gift Boxes
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a href="#story" class="btn btn-secondary" id="hero-cta-story">
+            Our Story
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="hero-stars" aria-label="5 star rating">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <div class="hero-trust-text">
+            <strong>4.9 / 5.0 Rating</strong>
+            Trusted by women seeking comfort, encouragement, and meaningful connection.
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: Gift Box Image -->
+      <div class="hero-image-wrapper">
+        <div class="hero-image-bg-circle" aria-hidden="true"></div>
+
+        <div class="hero-image-frame">
+          <img src="assets/images/hero-gift-box.png"
+               alt="Open Gracefully Given faith-inspired gift box with scripture cards, journal, lavender, and candle"
+               loading="eager" />
+        </div>
+
+        <!-- Floating Badge -->
+        <div class="hero-image-badge" aria-hidden="true">
+          <div class="badge-icon">🙏</div>
+          <div class="badge-text">
+            <strong>Curated With Prayer</strong>
+            <span>Every box, every season</span>
+          </div>
+        </div>
+
+        <!-- Top Right Tag -->
+        <div class="hero-image-tag" aria-hidden="true">✨ New Season Box</div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 2: MISSION
+  ══════════════════════════════════════════════════ -->
+  <section class="mission" id="mission" aria-label="Our mission">
+    <div class="container">
+      <div class="mission-inner">
+
+        <div class="mission-cross reveal" aria-hidden="true"></div>
+
+        <div class="section-label reveal reveal-delay-1">Our Purpose</div>
+
+        <h2 class="mission-heading reveal reveal-delay-2">Our Mission</h2>
+
+        <p class="mission-body reveal reveal-delay-3">
+          Every gift box is created with prayer, intention, and love.<br /><br />
+          Our mission is to encourage women through life's joyful celebrations and difficult seasons by providing meaningful gifts that bring comfort, hope, and faith. We believe every woman deserves to be reminded that she is never alone — that grace finds her wherever she is.
+        </p>
+
+        <blockquote class="mission-quote reveal reveal-delay-4">
+          <p>"She is clothed with strength and dignity, and she laughs without fear of the future."</p>
+          <cite>— Proverbs 31:25</cite>
+        </blockquote>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 3: FEATURED GIFT BOXES
+  ══════════════════════════════════════════════════ -->
+  <section class="products" id="products" aria-label="Featured gift boxes">
+    <div class="container">
+
+      <div class="products-header">
+        <div class="section-label reveal">Our Collections</div>
+        <h2 class="section-title reveal reveal-delay-1">Gift Boxes Designed With Purpose</h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          Each box is thoughtfully curated to bring comfort, encouragement, and joy to the women who receive them.
+        </p>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Card 1: Healing & Hope -->
+        <article class="product-card reveal reveal-delay-1" aria-label="Healing and Hope gift box">
+          <div class="product-card-image">
+            <img src="assets/images/box-healing.png"
+                 alt="Healing and Hope gift box with scripture cards, herbal tea, candle, and journal"
+                 loading="lazy" />
+            <span class="product-badge">Best Seller</span>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-card-name">Healing &amp; Hope</h3>
+            <p class="product-card-desc">
+              For the woman walking through a difficult season — a tender reminder that she is held, loved, and never alone.
+            </p>
+            <div class="product-contents">
+              <p class="product-contents-label">What's Inside</p>
+              <div class="product-tags">
+                <span class="product-tag">Scripture Cards</span>
+                <span class="product-tag">Leather Journal</span>
+                <span class="product-tag">Herbal Tea</span>
+                <span class="product-tag">Comfort Candle</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">$52 <span>+ free shipping</span></div>
+            <a href="#newsletter" class="btn btn-primary btn-sm" id="buy-healing">Shop Now</a>
+          </div>
+        </article>
+
+        <!-- Card 2: Grace & Gratitude -->
+        <article class="product-card reveal reveal-delay-2" aria-label="Grace and Gratitude gift box">
+          <div class="product-card-image">
+            <img src="assets/images/box-grace.png"
+                 alt="Grace and Gratitude celebration gift box with devotional, mug, and floral cards"
+                 loading="lazy" />
+            <span class="product-badge" style="background: var(--gold);">Fan Favorite</span>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-card-name">Grace &amp; Gratitude</h3>
+            <p class="product-card-desc">
+              A celebration of blessings, milestones, and joyful moments. The perfect gift for someone stepping into a new season.
+            </p>
+            <div class="product-contents">
+              <p class="product-contents-label">What's Inside</p>
+              <div class="product-tags">
+                <span class="product-tag">Devotional</span>
+                <span class="product-tag">Gold Cross Mug</span>
+                <span class="product-tag">Encouragement Cards</span>
+                <span class="product-tag">Gold Ribbon</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">$58 <span>+ free shipping</span></div>
+            <a href="#newsletter" class="btn btn-primary btn-sm" id="buy-grace">Shop Now</a>
+          </div>
+        </article>
+
+        <!-- Card 3: Loved Beyond Measure -->
+        <article class="product-card reveal reveal-delay-3" aria-label="Loved Beyond Measure gift box">
+          <div class="product-card-image">
+            <img src="assets/images/box-loved.png"
+                 alt="Loved Beyond Measure self-care faith gift box with Bible verse cards, face roller, and journal"
+                 loading="lazy" />
+            <span class="product-badge" style="background: var(--sage);">New Arrival</span>
+          </div>
+          <div class="product-card-body">
+            <h3 class="product-card-name">Loved Beyond Measure</h3>
+            <p class="product-card-desc">
+              A reminder of God's unconditional love, wrapped in a luxurious self-care experience for the woman who deserves rest and renewal.
+            </p>
+            <div class="product-contents">
+              <p class="product-contents-label">What's Inside</p>
+              <div class="product-tags">
+                <span class="product-tag">Bible Verse Cards</span>
+                <span class="product-tag">Rose Quartz Roller</span>
+                <span class="product-tag">Lavender Bath Salts</span>
+                <span class="product-tag">Faith Journal</span>
+              </div>
+            </div>
+          </div>
+          <div class="product-card-footer">
+            <div class="product-price">$64 <span>+ free shipping</span></div>
+            <a href="#newsletter" class="btn btn-primary btn-sm" id="buy-loved">Shop Now</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 4: SHOP BY SEASON OF LIFE
+  ══════════════════════════════════════════════════ -->
+  <section class="seasons" id="seasons" aria-label="Shop by season of life">
+    <div class="container">
+
+      <div class="seasons-header">
+        <div class="section-label reveal">Curated For You</div>
+        <h2 class="section-title reveal reveal-delay-1">Shop By Season of Life</h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          We believe grace meets you exactly where you are. Find the perfect box for your season.
+        </p>
+      </div>
+
+      <div class="seasons-grid">
+
+        <div class="season-card reveal reveal-delay-1" role="button" tabindex="0" aria-label="Encouragement gift box category">
+          <span class="season-emoji">🌿</span>
+          <h3 class="season-name">Encouragement</h3>
+          <p class="season-tagline">For the difficult days when she needs a reminder that she is not alone.</p>
+          <span class="season-link">
+            Explore Boxes
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+
+        <div class="season-card reveal reveal-delay-2" role="button" tabindex="0" aria-label="Healing gift box category">
+          <span class="season-emoji">🕊️</span>
+          <h3 class="season-name">Healing</h3>
+          <p class="season-tagline">For restoration and peace in the seasons of grief, loss, and recovery.</p>
+          <span class="season-link">
+            Explore Boxes
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+
+        <div class="season-card reveal reveal-delay-3" role="button" tabindex="0" aria-label="Friendship gift box category">
+          <span class="season-emoji">💛</span>
+          <h3 class="season-name">Friendship</h3>
+          <p class="season-tagline">For the woman who has been a source of strength and light in your life.</p>
+          <span class="season-link">
+            Explore Boxes
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+
+        <div class="season-card reveal reveal-delay-1" role="button" tabindex="0" aria-label="Celebration gift box category">
+          <span class="season-emoji">🎉</span>
+          <h3 class="season-name">Celebration</h3>
+          <p class="season-tagline">For joyful milestones — birthdays, graduations, new beginnings, and answered prayers.</p>
+          <span class="season-link">
+            Explore Boxes
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+
+        <div class="season-card reveal reveal-delay-2" role="button" tabindex="0" aria-label="Mother's Day gift box category">
+          <span class="season-emoji">🌸</span>
+          <h3 class="season-name">Mother's Day</h3>
+          <p class="season-tagline">For the women who nurture, sacrifice, and love with their whole hearts — she deserves to feel cherished.</p>
+          <span class="season-link">
+            Explore Boxes
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+
+        <div class="season-card reveal reveal-delay-3" role="button" tabindex="0" aria-label="Self care gift box category">
+          <span class="season-emoji">🕯️</span>
+          <h3 class="season-name">Self Care</h3>
+          <p class="season-tagline">For the moments of sacred rest — a reminder that filling her cup is an act of faith.</p>
+          <span class="season-link">
+            Explore Boxes
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </span>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 5: BRAND STORY
+  ══════════════════════════════════════════════════ -->
+  <section class="story" id="story" aria-label="Our brand story">
+    <div class="container">
+
+      <!-- Image Left -->
+      <div class="story-image-wrapper reveal">
+        <div class="story-image-decoration" aria-hidden="true"></div>
+        <div class="story-image-decoration-2" aria-hidden="true"></div>
+        <div class="story-image-frame">
+          <img src="assets/images/story-image.png"
+               alt="Woman sitting by a window with morning light, holding a Bible and tea beside a beautifully wrapped gift box"
+               loading="lazy" />
+        </div>
+      </div>
+
+      <!-- Content Right -->
+      <div class="story-content">
+        <p class="story-eyebrow reveal">Who We Are</p>
+        <h2 class="story-title reveal reveal-delay-1">
+          More Than<br />
+          <em>a Gift Box</em>
+        </h2>
+
+        <p class="story-text reveal reveal-delay-2">
+          Gracefully Given was born from a simple belief: every woman deserves to be reminded that she is loved, valued, and never alone.
+        </p>
+
+        <p class="story-text reveal reveal-delay-2">
+          What started as a heartfelt desire to encourage women through thoughtful gifting has grown into a mission to spread faith, hope, and kindness around the world — one carefully curated box at a time.
+        </p>
+
+        <div class="story-highlight reveal reveal-delay-3">
+          <span class="story-highlight-icon">✝</span>
+          <p>
+            Each box is assembled by hand, blessed with prayer, and sealed with the intention that whoever receives it will feel the love of God wrapped up in every layer.
+          </p>
+        </div>
+
+        <a href="#newsletter" class="story-cta reveal reveal-delay-4" id="story-read-more">
+          Read Our Full Story
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 6: TESTIMONIALS
+  ══════════════════════════════════════════════════ -->
+  <section class="testimonials" id="testimonials" aria-label="Customer testimonials">
+    <div class="container">
+
+      <div class="testimonials-header">
+        <div class="section-label reveal">Real Stories</div>
+        <h2 class="section-title reveal reveal-delay-1">Stories of Encouragement</h2>
+        <p class="section-subtitle reveal reveal-delay-2" style="margin: 1rem auto 0;">
+          These are not just gift boxes. These are moments of grace delivered to doorsteps.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card reveal reveal-delay-1" aria-label="Testimonial from Sarah M.">
+          <span class="testimonial-quote-icon" aria-hidden="true">"</span>
+          <div class="testimonial-stars" aria-label="5 stars">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <blockquote class="testimonial-text">
+            "I received a Gracefully Given box during one of the hardest seasons of my life. It brought tears to my eyes. Every single item felt like it was chosen just for me."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: var(--blush);">🌸</div>
+            <div class="testimonial-author-info">
+              <strong>Sarah M.</strong>
+              <span>Georgia, USA</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-2" aria-label="Testimonial from Michelle R.">
+          <span class="testimonial-quote-icon" aria-hidden="true">"</span>
+          <div class="testimonial-stars" aria-label="5 stars">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <blockquote class="testimonial-text">
+            "My friend felt truly seen and loved. The packaging was beautiful and the message inside was so powerful. She said it was exactly what she needed."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: var(--sage-light);">💛</div>
+            <div class="testimonial-author-info">
+              <strong>Michelle R.</strong>
+              <span>Texas, USA</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card reveal reveal-delay-3" aria-label="Testimonial from Jasmine T.">
+          <span class="testimonial-quote-icon" aria-hidden="true">"</span>
+          <div class="testimonial-stars" aria-label="5 stars">
+            <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+          </div>
+          <blockquote class="testimonial-text">
+            "Opening this box felt like receiving a hug from God. I didn't know I needed this until I held it in my hands. I've already ordered three more for my loved ones."
+          </blockquote>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar" style="background: var(--gold-light);">🕊️</div>
+            <div class="testimonial-author-info">
+              <strong>Jasmine T.</strong>
+              <span>North Carolina, USA</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 7: COMMUNITY
+  ══════════════════════════════════════════════════ -->
+  <section class="community" id="community" aria-label="Community section">
+    <div class="container">
+
+      <div class="community-header">
+        <div class="section-label reveal">Our Community</div>
+        <h2 class="section-title reveal reveal-delay-1">A Community Rooted In Grace</h2>
+        <p class="section-subtitle reveal reveal-delay-2">
+          Join thousands of women sharing faith, encouragement, and kindness. You are not alone in your season.
+        </p>
+      </div>
+
+      <div class="community-grid">
+
+        <!-- Large main image (left, spans 2 rows) -->
+        <div class="community-image-main reveal">
+          <img src="assets/images/community-grid.png"
+               alt="Women sharing faith gifts — collage of Scripture cards, gift unboxing, Bible flat lay, and candle"
+               loading="lazy" />
+        </div>
+
+        <!-- Top right: Quote card -->
+        <div class="community-quote-card reveal reveal-delay-1">
+          <p>"The grace of God is not just something we receive — it is something we pass on. Every gift you give is a ministry."</p>
+          <cite>— The Gracefully Given Team</cite>
+        </div>
+
+        <!-- Bottom right top: Verse card -->
+        <div class="community-verse-card reveal reveal-delay-2">
+          <span class="cross" aria-hidden="true">✝</span>
+          <p>"Her children arise and call her blessed; her husband also, and he praises her."</p>
+          <cite>— Proverbs 31:28</cite>
+        </div>
+
+      </div>
+
+      <!-- Instagram handle label -->
+      <div class="community-instagram-label reveal">
+        <a href="#community" id="instagram-link" aria-label="Follow us on Instagram">
+          📷 Follow us @GracefullyGiven for daily inspiration
+          <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2 7h10M8 3l4 4-4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 8: NEWSLETTER
+  ══════════════════════════════════════════════════ -->
+  <section class="newsletter" id="newsletter" aria-label="Newsletter signup">
+    <div class="container">
+      <div class="newsletter-inner">
+        <span class="newsletter-cross" aria-hidden="true">✝</span>
+        <h2 class="newsletter-heading reveal">Stay Connected</h2>
+        <p class="newsletter-subheading reveal reveal-delay-1">
+          Receive encouragement, scripture inspiration, exclusive gift box releases, and seasonal grace notes delivered right to your inbox.
+        </p>
+
+        <form class="newsletter-form reveal reveal-delay-2" id="newsletterForm" novalidate aria-label="Email subscription form">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            name="email"
+            class="newsletter-input"
+            placeholder="Enter your email address..."
+            required
+            autocomplete="email"
+            aria-required="true"
+          />
+          <button type="submit" class="newsletter-btn" id="newsletter-submit">
+            Join The Grace Community
+          </button>
+        </form>
+
+        <p class="newsletter-note reveal reveal-delay-3">
+          🕊️ We respect your privacy. Unsubscribe anytime. No spam — only grace.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ══════════════════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════════════════ -->
+  <footer class="footer" id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-top">
+
+        <!-- Brand -->
+        <div class="footer-brand">
+          <span class="footer-logo-main">Gracefully Given</span>
+          <span class="footer-logo-sub">Faith · Hope · Love</span>
+          <p class="footer-brand-desc">
+            Thoughtfully curated faith-inspired gift boxes for women in every season of life. Spreading grace, one gift at a time.
+          </p>
+          <div class="footer-socials">
+            <div class="footer-social-btn" role="button" tabindex="0" aria-label="Instagram">📷</div>
+            <div class="footer-social-btn" role="button" tabindex="0" aria-label="Pinterest">📌</div>
+            <div class="footer-social-btn" role="button" tabindex="0" aria-label="Facebook">💙</div>
+            <div class="footer-social-btn" role="button" tabindex="0" aria-label="TikTok">🎵</div>
+          </div>
+        </div>
+
+        <!-- Shop Links -->
+        <div>
+          <p class="footer-col-title">Shop</p>
+          <ul class="footer-links">
+            <li><a href="#products" id="footer-all-boxes">All Gift Boxes</a></li>
+            <li><a href="#seasons" id="footer-healing">Healing &amp; Hope</a></li>
+            <li><a href="#seasons" id="footer-grace">Grace &amp; Gratitude</a></li>
+            <li><a href="#seasons" id="footer-loved">Loved Beyond Measure</a></li>
+            <li><a href="#seasons" id="footer-custom">Custom Gift Box</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Links -->
+        <div>
+          <p class="footer-col-title">Company</p>
+          <ul class="footer-links">
+            <li><a href="#story" id="footer-about">About Us</a></li>
+            <li><a href="#community" id="footer-community-link">Community</a></li>
+            <li><a href="#newsletter" id="footer-contact">Contact</a></li>
+            <li><a href="#newsletter" id="footer-faq">FAQ</a></li>
+            <li><a href="#newsletter" id="footer-shipping">Shipping &amp; Returns</a></li>
+          </ul>
+        </div>
+
+        <!-- Mini Newsletter -->
+        <div class="footer-newsletter-mini">
+          <p class="footer-col-title">Grace Notes</p>
+          <p>Receive weekly scripture and encouragement in your inbox.</p>
+          <div class="footer-input-row">
+            <input type="email" id="footer-email" placeholder="Your email..." aria-label="Footer newsletter email" />
+            <button type="button" id="footer-subscribe">Subscribe</button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          © 2026 Gracefully Given. All rights reserved. Made with ✝ and love.
+        </p>
+        <div class="footer-bottom-links">
+          <a href="#" id="footer-privacy">Privacy Policy</a>
+          <a href="#" id="footer-terms">Terms of Service</a>
+          <a href="#" id="footer-accessibility">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">↑</button>
+
+  <!-- Visually hidden for screen readers -->
+  <style>.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }</style>
+
+  <script src="script.js"></script>
+</body>
+</html>

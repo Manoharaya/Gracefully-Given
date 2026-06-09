@@ -1,0 +1,12 @@
+{
+  "name": "gracefully-given",
+  "version": "1.0.0",
+  "description": "Gracefully Given Client Demo Homepage",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx http-server -p 3005"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
